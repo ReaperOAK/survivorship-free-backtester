@@ -89,8 +89,9 @@ def _load(universe):
     maxd = con.execute("SELECT MAX(date) FROM prices").fetchone()[0]
     cutoff = (pd.Timestamp(maxd) - pd.Timedelta(days=600)).date()
     ph = ",".join(["?"] * len(syms))
-    px = con.execute(f"SELECT date,symbol,close FROM prices WHERE symbol IN ({ph}) AND date>=? "
-                     f"ORDER BY date", [*syms, cutoff]).df().pivot(index="date", columns="symbol", values="close")
+    raw = con.execute(f"SELECT date,symbol,open,close FROM prices WHERE symbol IN ({ph}) AND date>=?",
+                      [*syms, cutoff]).df()
+    px = ds.back_adjust(raw).pivot(index="date", columns="symbol", values="close").sort_index()
     con.close()
     px.index = pd.to_datetime(px.index)
     return px.ffill(limit=5), maxd

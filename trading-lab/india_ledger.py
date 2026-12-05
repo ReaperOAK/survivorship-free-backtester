@@ -19,6 +19,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(__file__))
 import india_signal as strat
+from data_store import split_factor
 
 ACCOUNT = os.path.expanduser("~/.vibe-trading/india_account.json")
 DB = os.path.expanduser("~/.vibe-trading/market.duckdb")
@@ -53,6 +54,51 @@ def get_latest_price(sym: str) -> float:
     raise RuntimeError(f"CRITICAL: No market price found for held symbol '{sym}'. Aborting rather than masking as purchase cost.")
 
 
+def _price_date() -> str | None:
+    """Date of the newest close in the store (the day today's trades are priced at)."""
+    if not os.path.exists(DB):
+        return None
+    import duckdb
+    con = duckdb.connect(DB, read_only=True)
+    d = con.execute("SELECT max(date) FROM prices").fetchone()[0]
+    con.close()
+    return str(d) if d else None
+
+
+def apply_corporate_actions(a) -> bool:
+    """Rescale holdings for splits/bonuses/demergers since the last check, keeping value
+    unchanged (fraction goes to cash). True if any position changed."""
+    latest, since = _price_date(), a.get("ca_checked")
+    if latest is None:
+        return False
+    a["ca_checked"] = latest
+    if since is None or since >= latest or not a["positions"]:
+        return False
+    import duckdb
+    con = duckdb.connect(DB, read_only=True)
+    changed = False
+    for s, p in list(a["positions"].items()):
+        rows = con.execute("SELECT date, open, close FROM prices WHERE symbol = ? AND date >= ? ORDER BY date",
+                           [s, since]).fetchall()
+        for (d0, _, prev), (d1, open_, _) in zip(rows, rows[1:]):
+            f = split_factor(prev, open_) if (d1 - d0).days <= 10 else None
+            if f is None:
+                continue
+            exact = p["qty"] / f
+            qty = int(exact + 1e-9)
+            cash = (exact - qty) * open_
+            a["cash"] += cash
+            p["qty"], p["avg_price"] = qty, p["avg_price"] * f
+            a["history"].append({"date": str(d1), "action": "ADJUST", "symbol": s,
+                                 "qty": qty, "price": round(open_, 2), "rupees": round(cash, 2)})
+            print(f"[corporate action] {s} {d1}: factor {f:.4f} -> {qty} shares")
+            changed = True
+        if p["qty"] <= 0:
+            del a["positions"][s]
+    con.close()
+    return changed
+
+
 def start(cash):
     a = {"starting_balance": cash, "cash": cash, "positions": {}, "history": [], "opened": _today()}
     save_acct(a)
@@ -75,9 +121,17 @@ def equity(a, prices):
     return val
 
 
-def rebalance(a):
-    prices, targets, df, held, cash_frac = _prices_and_targets()
-    if not prices:
+def _risk_on(df) -> bool:
+    return getattr(df, "attrs", {}).get("risk_on", True)
+
+
+def rebalance(a, cash_only=False):
+    """Trade to the strategy's targets. cash_only (or a risk-off signal) sells everything."""
+    apply_corporate_actions(a)
+    prices, targets, df, held, cash_frac = ({}, {}, None, None, 1.0) if cash_only else _prices_and_targets()
+    if cash_only or not _risk_on(df):
+        targets = {}
+    elif not prices:
         print("Could not get market data right now (provider busy). Try again shortly.")
         return None
     
@@ -197,20 +251,37 @@ def _report(a, prices):
 
 
 def cron(a):
-    """Idempotent monthly auto-rebalance for the research account (ensemble_regime).
-    CRITICAL FIX: Only advances last_rebalance_month if rebalance() successfully executes!"""
-    month = pd.Timestamp.utcnow().strftime("%Y-%m")
-    if a.get("last_rebalance_month") != month:
-        print(f"[{_today()}] New month ({month}) — monthly rebalance (ensemble_regime):")
-        res = rebalance(a)
-        if res is not None:
-            a = res
-            a["last_rebalance_month"] = month
-            save_acct(a)
-        else:
+    """Idempotent DAILY run: monthly rebalance plus the registered daily regime stop
+    (KILL_RULE.md section 2). A KILLED account is liquidated and never buys again."""
+    checked = a.get("ca_checked")
+    if apply_corporate_actions(a) or (a["positions"] and a.get("ca_checked") != checked):
+        save_acct(a)
+    month = pd.Timestamp.now("UTC").strftime("%Y-%m")
+    due = a.get("last_rebalance_month") != month
+
+    if a.get("kill_rule_status") == "KILLED":
+        print(f"[{_today()}] Account KILLED by the kill rule - cash only.")
+        if a["positions"]:
+            rebalance(a, cash_only=True)
+        return
+
+    if not _risk_on(_prices_and_targets()[2]):
+        print(f"[{_today()}] Risk-OFF (market below 200-day trend) - holding cash.")
+        if a["positions"]:
+            rebalance(a, cash_only=True)
+            a["last_regime_exit"] = _price_date()
+        a["regime_cash"] = True
+        a["last_rebalance_month"] = month
+        save_acct(a)
+    elif due or a.get("regime_cash"):
+        print(f"[{_today()}] {'New month ' + month if due else 'Risk back ON'} - rebalance (ensemble_regime):")
+        if rebalance(a) is None:
             print(f"[{_today()}] Rebalance aborted due to market data error. Will retry tomorrow.")
+            return
+        a["last_rebalance_month"], a["regime_cash"] = month, False
+        save_acct(a)
     else:
-        print(f"[{_today()}] Already rebalanced for {month} — status only.")
+        print(f"[{_today()}] Already rebalanced for {month} - status only.")
         status(a)
 
 

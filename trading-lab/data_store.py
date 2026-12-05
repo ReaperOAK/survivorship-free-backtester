@@ -225,6 +225,39 @@ def all_symbols() -> list:
     return [r[0] for r in rows]
 
 
+_SPLIT_RATIOS = (0.1, 0.2, 0.25, 1 / 3, 0.5, 2 / 3, 2.0, 5.0, 10.0)
+
+
+def split_factor(prev_close, open_) -> float | None:
+    """Corporate-action price factor for an overnight gap, or None for an ordinary move.
+
+    shortcut: a gap beyond -30%/+40% counts as a split/bonus/demerger, so a smaller
+    action (bonus 1:3) is missed and a true overnight crash that size is hidden;
+    use a corporate-actions feed if that matters."""
+    if not (prev_close and prev_close > 0 and open_ and open_ > 0):  # NaN fails > 0
+        return None
+    r = open_ / prev_close
+    if 0.7 <= r <= 1.4:
+        return None
+    nearest = min(_SPLIT_RATIOS, key=lambda s: abs(r / s - 1))
+    return nearest if abs(r / nearest - 1) <= 0.08 else r
+
+
+def back_adjust(df: pd.DataFrame) -> pd.DataFrame:
+    """Long frame (symbol,date,open,close) -> same rows, close rescaled so splits are not returns."""
+    df = df.sort_values(["symbol", "date"]).reset_index(drop=True)
+    by = df.groupby("symbol")
+    prev, gap = by["close"].shift(), pd.to_datetime(df["date"]) - pd.to_datetime(by["date"].shift())
+    ratio = df["open"] / prev
+    hit = ((ratio < 0.7) | (ratio > 1.4)) & (gap <= pd.Timedelta(days=10))
+    factor = pd.Series(1.0, index=df.index)
+    for i in df.index[hit]:
+        factor[i] = split_factor(prev[i], df.at[i, "open"]) or 1.0
+    # each row is scaled by the product of every LATER factor of its symbol
+    later = factor[::-1].groupby(df["symbol"][::-1]).cumprod()[::-1] / factor
+    return df.assign(close=df["close"] * later)
+
+
 def get(symbols, start, end) -> pd.DataFrame:
     """Read close prices from the STORE (no network). Returns wide df: date x symbol."""
     con = _conn()

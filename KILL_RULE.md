@@ -40,6 +40,12 @@ The paper ledger (`india_account.json`) runs the **Daily Regime Stop** mechanism
 
 ---
 
+> **Errata 2026-12-05 (v1.2):** the daily stop described above was not implemented until this date
+> (see `CHANGELOG.md`). The figures in this section predate split adjustment and per-lot tax; the
+> current comparison is in the v1.2 changelog entry, where the daily stop shows a −24.7% drawdown.
+
+---
+
 ## 3. Hard Kill Triggers (Failure Conditions)
 If any of the following triggers trip, the strategy is **immediately and permanently decommissioned**:
 
@@ -62,7 +68,7 @@ If any of the following triggers trip, the strategy is **immediately and permane
 ---
 
 ## 5. Automated Enforcement Mechanism
-An automated cron watchdog (`trading-lab/kill_rule_watchdog.py`) executes on the 1st of every month:
+An automated cron watchdog (`trading-lab/kill_rule_watchdog.py`) executes daily after the ledger run (v1.2; v1.1 said monthly), and a `KILLED` ledger sells to cash and never buys again:
 1. Calculates trailing 12-month return against ICICI Pru Nifty 500 Index Fund NAV after 20% STCG.
 2. Checks current drawdown from peak.
 3. Evaluates cash drag percentage.

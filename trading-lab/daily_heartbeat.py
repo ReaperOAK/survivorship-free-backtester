@@ -162,6 +162,10 @@ def check_heartbeat():
             acct_cash = acct.get("cash", 0.0)
             if not acct_positions and acct_cash <= 0:
                 issues.append("CORRUPTED ACCOUNT: Primary account has zero cash and zero positions")
+            if acct.get("kill_rule_status") == "KILLED":
+                issues.append(f"KILL RULE TRIPPED: {'; '.join(acct.get('kill_rule_triggers', []))}")
+            if max_dt and acct.get("watchdog_date", "") < str(max_dt):
+                issues.append(f"KILL WATCHDOG STALE: last evaluated {acct.get('watchdog_date')}, prices at {max_dt}")
         except Exception as e:
             issues.append(f"ACCOUNT JSON ERROR: {e}")
 

@@ -16,6 +16,9 @@ import numpy as np
 import pandas as pd
 import duckdb
 
+sys.path.insert(0, os.path.dirname(__file__))
+from data_store import back_adjust
+
 warnings.filterwarnings("ignore")
 DB = os.path.expanduser("~/.vibe-trading/market.duckdb")
 COST, ANN, EPS = 0.0005, 252, 1e-9
@@ -34,10 +37,10 @@ def load(idx):
     have = [s for s in ever if s in store]
     ph = ",".join(["?"] * len(have))
     start = (snap_dates[0] - pd.Timedelta(days=400)).strftime("%Y-%m-%d")
-    df = con.execute(f"SELECT date,symbol,close FROM prices WHERE symbol IN ({ph}) AND date>=? ORDER BY date",
+    df = con.execute(f"SELECT date,symbol,open,close FROM prices WHERE symbol IN ({ph}) AND date>=?",
                      have + [start]).df()
     con.close()
-    px = df.pivot(index="date", columns="symbol", values="close").ffill(limit=5)
+    px = back_adjust(df).pivot(index="date", columns="symbol", values="close").sort_index().ffill(limit=5)
     px.index = pd.to_datetime(px.index)
     px = px[px.index <= snap_dates[-1] + pd.Timedelta(days=31)]
 
