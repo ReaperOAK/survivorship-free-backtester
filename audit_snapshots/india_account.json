@@ -1065,12 +1065,13 @@
     998128.3540399997,
     999108.8181199998,
     1001591.8881199997,
-    1041786.4927200002
+    1041786.4927200002,
+    1044494.2927199998
   ],
   "consecutive_cash_violations": 0,
   "kill_rule_status": "PASS",
   "last_rebalance_month": "2026-12",
   "cash_drag_month": "2026-12",
-  "watchdog_date": "2026-12-04",
-  "ca_checked": "2026-12-04"
+  "watchdog_date": "2026-12-07",
+  "ca_checked": "2026-12-07"
 }
