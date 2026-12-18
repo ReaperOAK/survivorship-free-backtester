@@ -1069,12 +1069,13 @@
     1044494.2927199998,
     1050990.8727199999,
     1054817.28272,
-    1063422.7727200002
+    1063422.7727200002,
+    1072014.8327200003
   ],
   "consecutive_cash_violations": 0,
   "kill_rule_status": "PASS",
   "last_rebalance_month": "2026-12",
   "cash_drag_month": "2026-12",
-  "watchdog_date": "2026-12-17",
-  "ca_checked": "2026-12-17"
+  "watchdog_date": "2026-12-18",
+  "ca_checked": "2026-12-18"
 }
