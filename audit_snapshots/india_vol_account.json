@@ -1,223 +1,7 @@
 {
   "starting_balance": 1000000.0,
-  "cash": 66397.5845199999,
-  "positions": {
-    "AETHER": {
-      "qty": 18,
-      "avg_price": 1709.9777777777779,
-      "entry_date": "2026-11-18"
-    },
-    "ANANDRATHI": {
-      "qty": 14,
-      "avg_price": 2399.121428571428,
-      "entry_date": "2026-11-18"
-    },
-    "APARINDS": {
-      "qty": 1,
-      "avg_price": 14171.0,
-      "entry_date": "2026-11-18"
-    },
-    "ATHERENERG": {
-      "qty": 17,
-      "avg_price": 1924.976470588235,
-      "entry_date": "2026-11-18"
-    },
-    "CPPLUS": {
-      "qty": 8,
-      "avg_price": 4095.55,
-      "entry_date": "2026-11-18"
-    },
-    "HFCL": {
-      "qty": 151,
-      "avg_price": 226.27000000000004,
-      "entry_date": "2026-11-18"
-    },
-    "LAURUSLABS": {
-      "qty": 13,
-      "avg_price": 2393.7846153846153,
-      "entry_date": "2026-11-18"
-    },
-    "MCX": {
-      "qty": 4,
-      "avg_price": 3705.4,
-      "entry_date": "2026-11-18"
-    },
-    "MTARTECH": {
-      "qty": 4,
-      "avg_price": 6044.0,
-      "entry_date": "2026-11-18"
-    },
-    "RUBICON": {
-      "qty": 17,
-      "avg_price": 1746.2058823529412,
-      "entry_date": "2026-11-18"
-    },
-    "SANSERA": {
-      "qty": 6,
-      "avg_price": 4731.8,
-      "entry_date": "2026-11-18"
-    },
-    "SHRIPISTON": {
-      "qty": 3,
-      "avg_price": 4322.1,
-      "entry_date": "2026-11-18"
-    },
-    "STLTECH": {
-      "qty": 84,
-      "avg_price": 405.15,
-      "entry_date": "2026-11-18"
-    },
-    "SYRMA": {
-      "qty": 10,
-      "avg_price": 1433.9,
-      "entry_date": "2026-11-18"
-    },
-    "WELCORP": {
-      "qty": 14,
-      "avg_price": 2289.2285714285713,
-      "entry_date": "2026-11-18"
-    },
-    "ACUTAAS": {
-      "qty": 8,
-      "avg_price": 4025.5875,
-      "entry_date": "2026-11-18"
-    },
-    "CASTROLIND": {
-      "qty": 89,
-      "avg_price": 191.2537078651685,
-      "entry_date": "2026-11-18"
-    },
-    "CIPLA": {
-      "qty": 11,
-      "avg_price": 1412.581818181818,
-      "entry_date": "2026-11-18"
-    },
-    "GILLETTE": {
-      "qty": 2,
-      "avg_price": 7174.5,
-      "entry_date": "2026-11-18"
-    },
-    "GLAND": {
-      "qty": 9,
-      "avg_price": 3420.666666666667,
-      "entry_date": "2026-11-18"
-    },
-    "IRCTC": {
-      "qty": 37,
-      "avg_price": 452.00945945945944,
-      "entry_date": "2026-11-18"
-    },
-    "LT": {
-      "qty": 4,
-      "avg_price": 4143.95,
-      "entry_date": "2026-11-18"
-    },
-    "LUPIN": {
-      "qty": 7,
-      "avg_price": 2007.8,
-      "entry_date": "2026-11-18"
-    },
-    "NATCOPHARM": {
-      "qty": 21,
-      "avg_price": 816.5190476190476,
-      "entry_date": "2026-11-18"
-    },
-    "NTPC": {
-      "qty": 52,
-      "avg_price": 323.72115384615387,
-      "entry_date": "2026-11-18"
-    },
-    "ONGC": {
-      "qty": 76,
-      "avg_price": 223.39921052631584,
-      "entry_date": "2026-11-18"
-    },
-    "SONACOMS": {
-      "qty": 36,
-      "avg_price": 928.2333333333333,
-      "entry_date": "2026-11-18"
-    },
-    "SRF": {
-      "qty": 6,
-      "avg_price": 2515.7000000000003,
-      "entry_date": "2026-11-18"
-    },
-    "SUNPHARMA": {
-      "qty": 8,
-      "avg_price": 1886.275,
-      "entry_date": "2026-11-18"
-    },
-    "TORNTPHARM": {
-      "qty": 3,
-      "avg_price": 4802.533333333334,
-      "entry_date": "2026-11-18"
-    },
-    "UTIAMC": {
-      "qty": 20,
-      "avg_price": 847.615,
-      "entry_date": "2026-11-18"
-    },
-    "WELSPUNLIV": {
-      "qty": 60,
-      "avg_price": 270.5443333333333,
-      "entry_date": "2026-11-18"
-    },
-    "INOXINDIA": {
-      "qty": 7,
-      "avg_price": 2170.4,
-      "entry_date": "2026-11-18"
-    },
-    "ACMESOLAR": {
-      "qty": 79,
-      "avg_price": 433.4,
-      "entry_date": "2026-11-30"
-    },
-    "SAILIFE": {
-      "qty": 18,
-      "avg_price": 1851.1999999999998,
-      "entry_date": "2026-11-30"
-    },
-    "ACC": {
-      "qty": 13,
-      "avg_price": 1239.1,
-      "entry_date": "2026-11-30"
-    },
-    "AJANTPHARM": {
-      "qty": 5,
-      "avg_price": 3339.5,
-      "entry_date": "2026-11-30"
-    },
-    "BATAINDIA": {
-      "qty": 27,
-      "avg_price": 623.25,
-      "entry_date": "2026-11-30"
-    },
-    "DRREDDY": {
-      "qty": 12,
-      "avg_price": 1378.3,
-      "entry_date": "2026-11-30"
-    },
-    "GRANULES": {
-      "qty": 20,
-      "avg_price": 823.95,
-      "entry_date": "2026-11-30"
-    },
-    "LENSKART": {
-      "qty": 23,
-      "avg_price": 728.5,
-      "entry_date": "2026-11-30"
-    },
-    "MGL": {
-      "qty": 15,
-      "avg_price": 1085.2,
-      "entry_date": "2026-11-30"
-    },
-    "OIL": {
-      "qty": 38,
-      "avg_price": 441.59999999999997,
-      "entry_date": "2026-11-30"
-    }
-  },
+  "cash": 1040888.3971200001,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-18",
@@ -1130,9 +914,355 @@
       "qty": 17,
       "price": 283.0,
       "rupees": 4820.62
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "AETHER",
+      "qty": 18,
+      "price": 2150.0,
+      "rupees": 38622.6
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ANANDRATHI",
+      "qty": 14,
+      "price": 2465.0,
+      "rupees": 34440.98
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "APARINDS",
+      "qty": 1,
+      "price": 13947.0,
+      "rupees": 13919.11
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ATHERENERG",
+      "qty": 17,
+      "price": 2100.0,
+      "rupees": 35628.6
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "CPPLUS",
+      "qty": 8,
+      "price": 4720.5,
+      "rupees": 37688.47
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "HFCL",
+      "qty": 151,
+      "price": 166.99,
+      "rupees": 25165.06
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "LAURUSLABS",
+      "qty": 13,
+      "price": 2631.3,
+      "rupees": 34138.49
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "MCX",
+      "qty": 4,
+      "price": 3809.8,
+      "rupees": 15208.72
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "MTARTECH",
+      "qty": 4,
+      "price": 7048.5,
+      "rupees": 28137.61
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "RUBICON",
+      "qty": 17,
+      "price": 2145.8,
+      "rupees": 36405.64
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SANSERA",
+      "qty": 6,
+      "price": 5511.5,
+      "rupees": 33002.86
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SHRIPISTON",
+      "qty": 3,
+      "price": 4726.8,
+      "rupees": 14152.04
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "STLTECH",
+      "qty": 84,
+      "price": 405.15,
+      "rupees": 33964.53
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SYRMA",
+      "qty": 10,
+      "price": 1709.0,
+      "rupees": 17055.82
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "WELCORP",
+      "qty": 14,
+      "price": 2379.8,
+      "rupees": 33250.57
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ACUTAAS",
+      "qty": 8,
+      "price": 4200.0,
+      "rupees": 33532.8
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "CASTROLIND",
+      "qty": 89,
+      "price": 188.79,
+      "rupees": 16768.71
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "CIPLA",
+      "qty": 11,
+      "price": 1513.5,
+      "rupees": 16615.2
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "GILLETTE",
+      "qty": 2,
+      "price": 6970.0,
+      "rupees": 13912.12
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "GLAND",
+      "qty": 9,
+      "price": 3370.9,
+      "rupees": 30277.42
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "IRCTC",
+      "qty": 37,
+      "price": 428.8,
+      "rupees": 15833.87
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "LT",
+      "qty": 4,
+      "price": 4187.5,
+      "rupees": 16716.5
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "LUPIN",
+      "qty": 7,
+      "price": 2157.1,
+      "rupees": 15069.5
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "NATCOPHARM",
+      "qty": 21,
+      "price": 851.2,
+      "rupees": 17839.45
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "NTPC",
+      "qty": 52,
+      "price": 312.3,
+      "rupees": 16207.12
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ONGC",
+      "qty": 76,
+      "price": 219.55,
+      "rupees": 16652.43
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SONACOMS",
+      "qty": 36,
+      "price": 1034.0,
+      "rupees": 37149.55
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SRF",
+      "qty": 6,
+      "price": 2457.0,
+      "rupees": 14712.52
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SUNPHARMA",
+      "qty": 8,
+      "price": 2206.2,
+      "rupees": 17614.3
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "TORNTPHARM",
+      "qty": 3,
+      "price": 5187.5,
+      "rupees": 15531.38
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "UTIAMC",
+      "qty": 20,
+      "price": 800.7,
+      "rupees": 15981.97
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "WELSPUNLIV",
+      "qty": 60,
+      "price": 269.6,
+      "rupees": 16143.65
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "INOXINDIA",
+      "qty": 7,
+      "price": 2613.2,
+      "rupees": 18255.82
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ACMESOLAR",
+      "qty": 79,
+      "price": 410.55,
+      "rupees": 32368.58
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "SAILIFE",
+      "qty": 18,
+      "price": 2230.0,
+      "rupees": 40059.72
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "ACC",
+      "qty": 13,
+      "price": 1033.3,
+      "rupees": 13406.03
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "AJANTPHARM",
+      "qty": 5,
+      "price": 3326.8,
+      "rupees": 16600.73
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "BATAINDIA",
+      "qty": 27,
+      "price": 561.35,
+      "rupees": 15126.14
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "DRREDDY",
+      "qty": 12,
+      "price": 1324.9,
+      "rupees": 15867.0
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "GRANULES",
+      "qty": 20,
+      "price": 802.45,
+      "rupees": 16016.9
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "LENSKART",
+      "qty": 23,
+      "price": 745.0,
+      "rupees": 17100.73
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "MGL",
+      "qty": 15,
+      "price": 1077.2,
+      "rupees": 16125.68
+    },
+    {
+      "date": "2026-12-29",
+      "action": "SELL",
+      "symbol": "OIL",
+      "qty": 38,
+      "price": 427.8,
+      "rupees": 16223.89
     }
   ],
   "opened": "2026-11-18",
   "last_rebalance_month": "2026-12",
-  "ca_checked": "2026-12-29"
+  "ca_checked": "2026-12-30",
+  "last_regime_exit": "2026-12-30",
+  "regime_cash": true
 }
