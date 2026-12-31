@@ -131,3 +131,6 @@
 [2026-12-30 17:30:02 UTC] Status: HEALTHY | Store: 2026-12-30 (Expected: 2026-12-30) | Main Book: 0 pos, Cash: Rs 1,058,318.02 | Vol Book: 0 pos, Cash: Rs 1,040,888.40
 [NOTICE] No external dead-man's switch or webhook configured in ~/.vibe-trading/alerts.json. If this OCI instance terminates, failures will go unnotified.
 [2026-12-30 17:30:02 UTC] Status: HEALTHY | Store: 2026-12-30 (Expected: 2026-12-30) | Main Book: 0 pos, Cash: Rs 1,058,318.02 | Vol Book: 0 pos, Cash: Rs 1,040,888.40
+[2026-12-31 17:30:02 UTC] Status: HEALTHY | Store: 2026-12-31 (Expected: 2026-12-31) | Main Book: 39 pos, Cash: Rs 94,561.03 | Vol Book: 39 pos, Cash: Rs 94,117.39
+[NOTICE] No external dead-man's switch or webhook configured in ~/.vibe-trading/alerts.json. If this OCI instance terminates, failures will go unnotified.
+[2026-12-31 17:30:02 UTC] Status: HEALTHY | Store: 2026-12-31 (Expected: 2026-12-31) | Main Book: 39 pos, Cash: Rs 94,561.03 | Vol Book: 39 pos, Cash: Rs 94,117.39
