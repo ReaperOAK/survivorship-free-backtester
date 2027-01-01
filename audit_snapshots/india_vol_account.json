@@ -1,6 +1,6 @@
 {
   "starting_balance": 1000000.0,
-  "cash": 94117.39464000028,
+  "cash": 95492.56026000029,
   "positions": {
     "ACUTAAS": {
       "qty": 8,
@@ -38,12 +38,12 @@
       "entry_date": "2026-12-30"
     },
     "HFCL": {
-      "qty": 211,
+      "qty": 210,
       "avg_price": 164.09,
       "entry_date": "2026-12-30"
     },
     "HONASA": {
-      "qty": 59,
+      "qty": 57,
       "avg_price": 582.0,
       "entry_date": "2026-12-30"
     },
@@ -63,8 +63,8 @@
       "entry_date": "2026-12-30"
     },
     "SAILIFE": {
-      "qty": 15,
-      "avg_price": 2186.3,
+      "qty": 16,
+      "avg_price": 2181.95625,
       "entry_date": "2026-12-30"
     },
     "SANSERA": {
@@ -112,13 +112,8 @@
       "avg_price": 387.0,
       "entry_date": "2026-12-30"
     },
-    "GICRE": {
-      "qty": 55,
-      "avg_price": 313.65,
-      "entry_date": "2026-12-30"
-    },
     "ICICIGI": {
-      "qty": 10,
+      "qty": 9,
       "avg_price": 1733.3,
       "entry_date": "2026-12-30"
     },
@@ -133,13 +128,8 @@
       "entry_date": "2026-12-30"
     },
     "KAJARIACER": {
-      "qty": 15,
-      "avg_price": 1091.9,
-      "entry_date": "2026-12-30"
-    },
-    "LENSKART": {
-      "qty": 24,
-      "avg_price": 721.0,
+      "qty": 16,
+      "avg_price": 1090.825,
       "entry_date": "2026-12-30"
     },
     "LICI": {
@@ -153,8 +143,8 @@
       "entry_date": "2026-12-30"
     },
     "MCX": {
-      "qty": 4,
-      "avg_price": 3908.5,
+      "qty": 8,
+      "avg_price": 3965.75,
       "entry_date": "2026-12-30"
     },
     "NTPC": {
@@ -163,13 +153,13 @@
       "entry_date": "2026-12-30"
     },
     "NTPCGREEN": {
-      "qty": 223,
+      "qty": 221,
       "avg_price": 77.46,
       "entry_date": "2026-12-30"
     },
     "OIL": {
-      "qty": 40,
-      "avg_price": 427.9,
+      "qty": 41,
+      "avg_price": 427.64878048780486,
       "entry_date": "2026-12-30"
     },
     "ONGC": {
@@ -193,9 +183,14 @@
       "entry_date": "2026-12-30"
     },
     "WELSPUNLIV": {
-      "qty": 63,
-      "avg_price": 271.65,
+      "qty": 64,
+      "avg_price": 271.56640624999994,
       "entry_date": "2026-12-30"
+    },
+    "AJANTPHARM": {
+      "qty": 5,
+      "avg_price": 3265.4,
+      "entry_date": "2026-12-31"
     }
   },
   "history": [
@@ -1766,11 +1761,107 @@
       "qty": 63,
       "price": 271.65,
       "rupees": 17148.18
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "HFCL",
+      "qty": 1,
+      "price": 163.7,
+      "rupees": 163.37
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "HONASA",
+      "qty": 2,
+      "price": 604.8,
+      "rupees": 1207.18
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "GICRE",
+      "qty": 55,
+      "price": 309.85,
+      "rupees": 17007.67
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "ICICIGI",
+      "qty": 1,
+      "price": 1726.7,
+      "rupees": 1723.25
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "LENSKART",
+      "qty": 24,
+      "price": 730.0,
+      "rupees": 17484.96
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "NTPCGREEN",
+      "qty": 2,
+      "price": 78.02,
+      "rupees": 155.73
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "MCX",
+      "qty": 4,
+      "price": 4023.0,
+      "rupees": 16124.18
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "SAILIFE",
+      "qty": 1,
+      "price": 2116.8,
+      "rupees": 2121.03
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "AJANTPHARM",
+      "qty": 5,
+      "price": 3265.4,
+      "rupees": 16359.65
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "KAJARIACER",
+      "qty": 1,
+      "price": 1074.7,
+      "rupees": 1076.85
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "OIL",
+      "qty": 1,
+      "price": 417.6,
+      "rupees": 418.44
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "WELSPUNLIV",
+      "qty": 1,
+      "price": 266.3,
+      "rupees": 266.83
     }
   ],
   "opened": "2026-11-18",
-  "last_rebalance_month": "2026-12",
-  "ca_checked": "2026-12-31",
+  "last_rebalance_month": "2027-01",
+  "ca_checked": "2027-01-01",
   "last_regime_exit": "2026-12-30",
   "regime_cash": false
 }

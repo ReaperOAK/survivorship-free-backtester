@@ -1,6 +1,6 @@
 {
   "starting_balance": 1000000.0,
-  "cash": 94561.03104000028,
+  "cash": 100504.94842000028,
   "positions": {
     "ACUTAAS": {
       "qty": 8,
@@ -43,12 +43,12 @@
       "entry_date": "2026-12-30"
     },
     "HONASA": {
-      "qty": 60,
+      "qty": 58,
       "avg_price": 582.0,
       "entry_date": "2026-12-30"
     },
     "LAURUSLABS": {
-      "qty": 13,
+      "qty": 12,
       "avg_price": 2687.0,
       "entry_date": "2026-12-30"
     },
@@ -78,7 +78,7 @@
       "entry_date": "2026-12-30"
     },
     "STLTECH": {
-      "qty": 87,
+      "qty": 86,
       "avg_price": 405.15,
       "entry_date": "2026-12-30"
     },
@@ -108,13 +108,8 @@
       "entry_date": "2026-12-30"
     },
     "COALINDIA": {
-      "qty": 45,
+      "qty": 44,
       "avg_price": 387.0,
-      "entry_date": "2026-12-30"
-    },
-    "GICRE": {
-      "qty": 56,
-      "avg_price": 313.65,
       "entry_date": "2026-12-30"
     },
     "ICICIGI": {
@@ -128,8 +123,8 @@
       "entry_date": "2026-12-30"
     },
     "IRCTC": {
-      "qty": 40,
-      "avg_price": 431.8,
+      "qty": 41,
+      "avg_price": 431.6817073170732,
       "entry_date": "2026-12-30"
     },
     "KAJARIACER": {
@@ -137,13 +132,8 @@
       "avg_price": 1091.9,
       "entry_date": "2026-12-30"
     },
-    "LENSKART": {
-      "qty": 24,
-      "avg_price": 721.0,
-      "entry_date": "2026-12-30"
-    },
     "LICI": {
-      "qty": 45,
+      "qty": 44,
       "avg_price": 390.25,
       "entry_date": "2026-12-30"
     },
@@ -153,8 +143,8 @@
       "entry_date": "2026-12-30"
     },
     "MCX": {
-      "qty": 4,
-      "avg_price": 3908.5,
+      "qty": 8,
+      "avg_price": 3965.75,
       "entry_date": "2026-12-30"
     },
     "NTPC": {
@@ -163,17 +153,17 @@
       "entry_date": "2026-12-30"
     },
     "NTPCGREEN": {
-      "qty": 227,
+      "qty": 224,
       "avg_price": 77.46,
       "entry_date": "2026-12-30"
     },
     "OIL": {
-      "qty": 41,
-      "avg_price": 427.8999999999999,
+      "qty": 42,
+      "avg_price": 427.6547619047618,
       "entry_date": "2026-12-30"
     },
     "ONGC": {
-      "qty": 81,
+      "qty": 80,
       "avg_price": 217.32999999999998,
       "entry_date": "2026-12-30"
     },
@@ -188,14 +178,19 @@
       "entry_date": "2026-12-30"
     },
     "UTIAMC": {
-      "qty": 21,
-      "avg_price": 808.95,
+      "qty": 22,
+      "avg_price": 808.3886363636364,
       "entry_date": "2026-12-30"
     },
     "WELSPUNLIV": {
-      "qty": 64,
-      "avg_price": 271.65,
+      "qty": 65,
+      "avg_price": 271.56769230769225,
       "entry_date": "2026-12-30"
+    },
+    "AJANTPHARM": {
+      "qty": 5,
+      "avg_price": 3265.4,
+      "entry_date": "2026-12-31"
     }
   },
   "history": [
@@ -1694,6 +1689,126 @@
       "qty": 64,
       "price": 271.65,
       "rupees": 17420.37
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "HONASA",
+      "qty": 2,
+      "price": 604.8,
+      "rupees": 1207.18
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "LAURUSLABS",
+      "qty": 1,
+      "price": 2701.9,
+      "rupees": 2696.5
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "STLTECH",
+      "qty": 1,
+      "price": 405.15,
+      "rupees": 404.34
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "COALINDIA",
+      "qty": 1,
+      "price": 390.0,
+      "rupees": 389.22
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "GICRE",
+      "qty": 56,
+      "price": 309.85,
+      "rupees": 17316.9
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "LENSKART",
+      "qty": 24,
+      "price": 730.0,
+      "rupees": 17484.96
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "LICI",
+      "qty": 1,
+      "price": 390.9,
+      "rupees": 390.12
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "NTPCGREEN",
+      "qty": 3,
+      "price": 78.02,
+      "rupees": 233.59
+    },
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "symbol": "ONGC",
+      "qty": 1,
+      "price": 216.65,
+      "rupees": 216.22
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "MCX",
+      "qty": 4,
+      "price": 4023.0,
+      "rupees": 16124.18
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "AJANTPHARM",
+      "qty": 5,
+      "price": 3265.4,
+      "rupees": 16359.65
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "IRCTC",
+      "qty": 1,
+      "price": 426.95,
+      "rupees": 427.8
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "OIL",
+      "qty": 1,
+      "price": 417.6,
+      "rupees": 418.44
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "UTIAMC",
+      "qty": 1,
+      "price": 796.6,
+      "rupees": 798.19
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "symbol": "WELSPUNLIV",
+      "qty": 1,
+      "price": 266.3,
+      "rupees": 266.83
     }
   ],
   "opened": "2026-11-18",
@@ -1710,10 +1825,10 @@
   ],
   "consecutive_cash_violations": 0,
   "kill_rule_status": "PASS",
-  "last_rebalance_month": "2026-12",
-  "cash_drag_month": "2026-12",
-  "watchdog_date": "2026-12-31",
-  "ca_checked": "2026-12-31",
+  "last_rebalance_month": "2027-01",
+  "cash_drag_month": "2027-01",
+  "watchdog_date": "2027-01-01",
+  "ca_checked": "2027-01-01",
   "last_regime_exit": "2026-12-30",
   "regime_cash": false
 }
